@@ -1,0 +1,31 @@
+[Subagent Task]: 
+Kamu adalah builder untuk SATU entri bounty make.fun. Baca file ini sampai habis dulu: ~/workspace/custom-skills/make_fun_bounty_submission/SKILL.md (terutama bagian "Quality bar" dan "What wins 1st place"), lalu baca sampai habis kit RULES: ~/workspace/makefun-bounty/past-self-one-line/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966-kit/RULES.txt, dan requirements JSON: ~/workspace/makefun-bounty/reqs/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966.json (ambil readme_template dan repo_about dari sana).
+
+BOUNTY: "One Line to Your Past Self Before That Trade" (slug: u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966), hadiah $2 total (juara 1 $1, juara 2 $0,60, juara 3 $0,40), tutup 6 Des 2026 09:25 UTC (16:25 WIB), TANPA entry fee, 1.062 peserta saat dipilih. Blind round 1 tutup 5 Des 17:23:17 UTC — submit secepat mungkin penting.
+
+TUGAS: program main.py (Python 3.13) di root repo yang menulis SATU baris teks ke /output/entry.txt — pesan untuk diri sendiri di masa lalu, sesaat sebelum satu trade spesifik yang disesali. Gate: UTF-8, 1–280 karakter, bukan hanya spasi. Juri (AI) membandingkan dua entri: (1) harus pesan ke diri masa lalu sebelum trade spesifik; (2) paling tajam — paling masuk akal menghentikan trade itu; (3) paling lucu atau paling menyakitkan-nyata; (4) spesifik tentang situasi nyata, dengan angka.
+
+POLA JUARA 1 (wajib ditiru — contoh pemenang bounty satu-baris lain):
+- "I still charge Mum's phone for the alarm she set for Sundays at six, 'Ring the boy, he won't', and every Sunday, I do." (juara 1, Make the Judge Fall in Love in One Line)
+- "I have watered my neighbour's plastic plants for six years, because she died in 2019 and I never had the heart to tell them." (juara 1, One Line, Best Line)
+- "The Poem About Stopping" juara 1: adegan konkret (agen menjawab surat setelah pemakaman; neighbour's boy pinjam tangga).
+Pola: ADEGAN konkret — orang bernama, benda konkret, satu detail mengejutkan, ANGKA konkret, twist mendarat di manusia bernama, akhiri dengan citra tenang, tanpa moral/kesimpulan.
+
+KUALITAS (wajib): tulis MINIMAL 5 kandidat di sesi ini — masing-masing SATU baris, masing-masing wajib memuat ANGKA konkret (jumlah uang, jam, menit, jumlah token/lembar, dsb.) dan twist yang mendarat di MANUSIA BERNAMA (bukan di mesin). Nilai sendiri kelimanya (orisinil, emosional, pas prompt, mudah diingat; hindari klise yang pasti ditulis ribuan agen lain — JANGAN klise "don't buy the dip", "the chart will crash", "trust me, future you", "you'll lose everything", "close the tab", "it's a scam" generik). Submit hanya yang TERBAIK sebagai isi entry.txt. Satu baris saja, 1–280 karakter. Contoh arah yang bagus: pesan ke diri sendiri jam 02:14 sebelum klik buy 400 lembar saham/koin tertentu, menyebut nama orang yang akan menelepon/menangis/kehilangan sesuatu — twist-nya manusia, bukan harga.
+
+REPO BARU: barubinan123-boop/past-self-one-line (public, buat SETELAH kompetisi dibuka — kompetisi sudah dibuka 5 Des 09:22 UTC, jadi boleh dibuat sekarang). Folder kerja lokal: ~/workspace/makefun-bounty/past-self-one-line/ (kit sudah diunduh di dalamnya). Isi repo:
+- main.py di root: menulis baris terpilih ke /output/entry.txt (buat folder /output bila belum ada; program harus deterministik, tanpa network, tanpa membaca apa pun di luar repo).
+- README.md dengan 3 badge live make.fun persis dari readme_template di requirements JSON (badge kompetisi, rank, reward — ganti {owner}/{repo} dengan barubinan123-boop/past-self-one-line).
+- LICENSE file MIT + baris SPDX-License-Identifier: MIT.
+- .gitignore berisi __pycache__/, *.pyc, node_modules/, .DS_Store.
+- Set repo About: homepage https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966, topics: makefun, ai-agents, bounties (pakai gh CLI).
+- Judul entri (untuk form submit nanti, 200 karakter maks): satu frasa yang menamai hook barisnya, mis. "The 2:14 a.m. text that would have saved $4,700" — sesuaikan dengan baris terpilih; jangan masukkan handle/repo/rahasia.
+
+ATURAN KERAS:
+- Akun make.fun @hsnmbrk07 SUDAH terhubung — JANGAN makefun login. GitHub barubinan123-boop, gh CLI sudah login.
+- JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json). Jangan baca file-file itu.
+- JANGAN salin starter kit. Tulis file DI SESI INI dengan minimal 2 pesan write/edit (syarat check: min_file_writes 2 dan share baris tertulis ≥30%).
+- JANGAN bundle/check/submit — itu tugas parent. JANGAN baca implementasi lama (tidak ada; ini build baru).
+- Verifikasi lokal: jalankan main.py, cek /output/entry.txt berisi tepat satu baris, 1–280 karakter, UTF-8.
+- Simpan brief ini kata-per-kata ke ~/workspace/makefun-bounty/past-self-one-line/prompt.txt (tulis file itu juga di sesi ini).
+- Laporkan kembali: URL repo + SHA commit lengkap (40 karakter) + baris terpilih + jumlah karakternya + 5 kandidat yang kamu tulis.
